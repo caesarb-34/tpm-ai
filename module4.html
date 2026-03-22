@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 04: Hands-On Labs & Exercises — evolv TPM AI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img class="logo-img-light" src="https://evolv.consulting/wp-content/uploads/2020/09/logo.png" alt="evolv" />
+      <img class="logo-img-dark"  src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+      <span class="logo-sub">TPM AI Program</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-modules">
+        <li><a href="module1.html" title="AI Fundamentals">01</a></li>
+        <li><a href="module2.html" title="Productivity & Workflow Automation">02</a></li>
+        <li><a href="module3.html" title="Client Case Studies">03</a></li>
+        <li><a href="module4.html" class="active" title="Hands-On Labs & Exercises">04</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="hero-label">Module 04</p>
+        <h1>Hands-On Labs<br />&amp; <em>Exercises</em></h1>
+        <p class="hero-desc">Apply what you've learned. Each exercise maps to a real TPM scenario — copy the starter prompt, adapt it to your program context, and iterate until the output is something you'd actually send or use.</p>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- Lab 1 -->
+      <div class="section">
+        <p class="section-label">Lab 01 &mdash; AI Fundamentals</p>
+        <h2>Prompt Engineering Practice</h2>
+        <p>These exercises build your core prompting muscle. Each one targets a high-frequency TPM output. Start with the starter prompt, run it in ChatGPT or Claude, then iterate — tighten the instructions, change the audience, adjust the format — until you understand what levers move the output.</p>
+
+        <div class="lab-list">
+          <div class="lab-item">
+            <span class="lab-num">01</span>
+            <div>
+              <h3>Write a Program Status Report</h3>
+              <p>Use the starter prompt below with your own program context. Focus on how changing the audience (VP vs. peer TPM) affects the output. Try adding a constraint like "under 200 words" or "use a RAG table."</p>
+              <div class="lab-prompt">"You are a TPM at [company]. Write a weekly status report for [program name]. Current state: [brief description]. Key risks: [list]. Decisions needed: [list]. Audience: [VP of Engineering / Steering Committee]. Format: RAG status table followed by a 3-sentence narrative."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">02</span>
+            <div>
+              <h3>Generate a RAID Log</h3>
+              <p>Provide a one-paragraph program description and ask AI to generate a starter RAID log. Then challenge it to find gaps — ask "What risks am I likely missing given this program context?"</p>
+              <div class="lab-prompt">"Here is a description of my program: [paste description]. Generate a RAID log with at least 3 entries per category (Risks, Assumptions, Issues, Dependencies). Then identify 2-3 risks that are commonly overlooked in programs like this one."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">03</span>
+            <div>
+              <h3>Draft a Stakeholder Email</h3>
+              <p>Practice adapting tone for different audiences. Write the same bad-news message (a scope change or delay) for three audiences: an internal engineering team, a product VP, and an external client. Notice how AI adjusts framing, level of detail, and language.</p>
+              <div class="lab-prompt">"Draft an email announcing a 3-week delay to [milestone]. Audience: [choose one: engineering team / product VP / external client]. Tone: professional and solution-oriented. Include: reason for delay (brief), impact, and proposed mitigation. Max 150 words."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">04</span>
+            <div>
+              <h3>Explore Model Differences</h3>
+              <p>Run the same complex prompt — a program risk analysis or a milestone planning request — in ChatGPT, Claude, and Gemini. Compare the outputs: structure, depth, tone, and accuracy. Document which tool you'd reach for and why.</p>
+              <div class="lab-prompt">"You are a TPM planning a 6-month API platform migration. The program involves 5 teams, 3 external vendors, and a hard regulatory deadline. Generate a risk register with likelihood and impact ratings, and suggest a critical path. Include assumptions."</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 2 -->
+      <div class="section">
+        <p class="section-label">Lab 02 &mdash; Workflow Automation</p>
+        <h2>Jira Data &amp; Reporting Exercises</h2>
+        <p>These exercises use real or simulated Jira data. If you don't have a live export handy, ask AI to generate a sample Jira CSV for a fictional program — then use that as your input for the exercises below.</p>
+
+        <div class="lab-list">
+          <div class="lab-item">
+            <span class="lab-num">05</span>
+            <div>
+              <h3>Generate a Sample Jira Dataset</h3>
+              <p>Start here if you don't have live data. Ask AI to create a realistic Jira sprint export for a fictional payments program — you'll use it as the input for exercises 06 and 07.</p>
+              <div class="lab-prompt">"Generate a realistic Jira sprint export as a markdown table for a fictional payments API program. Include 15 tickets across 3 teams. Columns: Issue Key, Summary, Status (To Do / In Progress / Done / Blocked), Assignee, Story Points, Priority, Due Date. Include 3 blocked tickets and 2 overdue items."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">06</span>
+            <div>
+              <h3>Generate a Sprint Health Summary</h3>
+              <p>Feed your Jira data (real or generated) and ask AI to analyze sprint health. Practice adding constraints: "flag items overdue by more than 2 days," "group by team," "output as a risk table."</p>
+              <div class="lab-prompt">"Here is a Jira sprint export: [paste table]. Analyze sprint health and generate a summary that includes: (1) completion rate by team, (2) blocked tickets with blocker reason if available, (3) overdue items, (4) overall RAG status with justification. Format as a structured report."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">07</span>
+            <div>
+              <h3>Build a Meeting Summary Workflow</h3>
+              <p>Write or paste a short fictional meeting transcript (5-10 exchanges), then use the prompt below to generate a structured summary. Iterate by asking AI to also draft a follow-up Slack message to the team.</p>
+              <div class="lab-prompt">"Here is a meeting transcript: [paste transcript]. Extract and format: (1) decisions made (owner + decision), (2) action items (owner, task, due date), (3) open questions requiring follow-up, (4) risks or blockers raised. Then draft a 3-sentence Slack summary to post in #team-channel."</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lab 3 -->
+      <div class="section">
+        <p class="section-label">Lab 03 &mdash; Advanced Scenarios</p>
+        <h2>Real-World TPM Scenarios</h2>
+        <p>These exercises simulate the kinds of high-stakes, time-pressured situations where AI augmentation has the biggest impact. Work through at least one from this section and bring your output to your next team sync for a peer review.</p>
+
+        <div class="lab-list">
+          <div class="lab-item">
+            <span class="lab-num">08</span>
+            <div>
+              <h3>Escalation Memo</h3>
+              <p>A critical dependency has been unresolved for two weeks, and it's now on the critical path. Draft an escalation memo to the VP level. Ask AI to help you frame the problem, quantify the risk, and propose three resolution options with trade-offs.</p>
+              <div class="lab-prompt">"I need to escalate a dependency issue that is blocking our Q3 launch. The dependency owner is Team X. The issue has been open for 14 days. Impact: 3-week delay to customer-facing milestone if unresolved this week. Draft an escalation memo to the VP of Engineering. Include: situation summary, business impact, options (3), and recommended action. Professional tone."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">09</span>
+            <div>
+              <h3>Post-Incident Summary</h3>
+              <p>After a production incident, TPMs are often responsible for producing a post-mortem summary for leadership. Practice generating a structured post-incident report from a brief incident description — then ask AI to identify process gaps the incident revealed.</p>
+              <div class="lab-prompt">"Write a post-incident summary for leadership. Incident: [brief description — e.g., 4-hour API outage on 2026-03-15, affecting 12% of users]. Include: timeline, root cause, customer impact, immediate remediation, and 3 process improvements to prevent recurrence. Tone: factual, accountable, solution-focused."</div>
+            </div>
+          </div>
+          <div class="lab-item">
+            <span class="lab-num">10</span>
+            <div>
+              <h3>Build Your Own Prompt Template</h3>
+              <p>Identify the single most time-consuming recurring output in your current program. Design a reusable prompt template for it: define the context block, the instruction block, the format block, and the output criteria. Share it with your team as a starting point for a shared prompt library.</p>
+              <div class="lab-prompt">"I want to build a reusable prompt template for [task]. Help me design it with the following sections: (1) Context block — what standing information should always be provided, (2) Instruction block — the core request, (3) Format block — output structure, (4) Quality criteria — how to evaluate if the output is good. Then generate a filled example using fictional data."</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reference -->
+      <div class="section">
+        <p class="section-label">Reference</p>
+        <h2>Prompt Template Cheat Sheet</h2>
+        <p>Use this structure as your starting point for any new prompt. Fill in each block before you send — the more specific each block is, the better the output.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>Role</h3>
+            <p>Set the AI's perspective. "You are a TPM at a fintech company with 10 years of experience managing cross-functional programs."</p>
+          </div>
+          <div class="topic-card">
+            <h3>Context</h3>
+            <p>Provide the relevant background. Program name, team size, tech stack, current state, constraints, prior decisions. More context = better output.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Task</h3>
+            <p>State what you need clearly and specifically. Use action verbs: draft, analyze, summarize, identify, rank, compare, generate.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Format</h3>
+            <p>Specify the output structure: bullet list, table, prose, RAG status, numbered steps, email format. Include length constraints if needed.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Audience</h3>
+            <p>Name the audience and their context. "Audience: VP of Engineering who is familiar with the program but not the technical details." This shapes tone and depth.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Constraints</h3>
+            <p>Add guardrails: word limits, what to exclude, assumptions to surface, tone requirements, or things to avoid. Constraints reduce variance in the output.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="bottom-nav">
+    <a class="btn-nav" href="module3.html">&larr; Previous</a>
+    <a class="btn-nav-home" href="index.html">&uarr; All Modules</a>
+    <a class="btn-nav disabled" href="#">Next &rarr;</a>
+  </div>
+
+  <footer>
+    <img class="footer-logo-img" src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+    <p>&copy; 2026 evolv Consulting. Internal use only.</p>
+    <p>Module 04 of 04</p>
+  </footer>
+
+</body>
+</html>

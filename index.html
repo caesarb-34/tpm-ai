@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TPM AI Upleveling — evolv Consulting</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img class="logo-img-light" src="https://evolv.consulting/wp-content/uploads/2020/09/logo.png" alt="evolv" />
+      <img class="logo-img-dark"  src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+      <span class="logo-sub">TPM AI Program</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-modules">
+        <li><a href="module1.html" title="AI Fundamentals">01</a></li>
+        <li><a href="module2.html" title="Productivity & Workflow Automation">02</a></li>
+        <li><a href="module3.html" title="Client Case Studies">03</a></li>
+        <li><a href="module4.html" title="Hands-On Labs & Exercises">04</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="hero-label">Internal Learning Program</p>
+        <h1>AI Upleveling<br />for <em>TPMs</em></h1>
+        <p class="hero-desc">A structured four-module program for Technical Program Managers to build fluency in AI principles, tools, and practices — and put them to work on day one.</p>
+      </div>
+    </div>
+
+    <div class="module-grid-wrap">
+      <h2>Four Modules</h2>
+      <div class="module-grid">
+        <a class="module-card" href="module1.html">
+          <span class="card-number">Module 01</span>
+          <span class="card-title">AI Fundamentals</span>
+          <span class="card-blurb">Core AI/ML concepts, prompt engineering techniques, and a practical orientation to the current tools landscape — from ChatGPT to Claude Code.</span>
+          <span class="card-arrow">Explore &rarr;</span>
+        </a>
+        <a class="module-card" href="module2.html">
+          <span class="card-number">Module 02</span>
+          <span class="card-title">Productivity &amp; Workflow Automation</span>
+          <span class="card-blurb">Automate status reports, meeting summaries, and action items. Turn Jira data into AI-powered dashboards that stakeholders actually want to read.</span>
+          <span class="card-arrow">Explore &rarr;</span>
+        </a>
+        <a class="module-card" href="module3.html">
+          <span class="card-number">Module 03</span>
+          <span class="card-title">Client Case Studies</span>
+          <span class="card-blurb">Real-world examples from evolv engagements at SoFi, Toyota, and PayPal — how AI changed the way TPMs drove delivery and stakeholder alignment.</span>
+          <span class="card-arrow">Explore &rarr;</span>
+        </a>
+        <a class="module-card" href="module4.html">
+          <span class="card-number">Module 04</span>
+          <span class="card-title">Hands-On Labs &amp; Exercises</span>
+          <span class="card-blurb">Practice prompts, scenario-based exercises, and reusable templates you can apply immediately to your programs, risk reviews, and stakeholder communications.</span>
+          <span class="card-arrow">Explore &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <img class="footer-logo-img" src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+    <p>&copy; 2026 evolv Consulting. Internal use only.</p>
+    <p>4 Modules &middot; AI Upleveling Program</p>
+  </footer>
+
+</body>
+</html>

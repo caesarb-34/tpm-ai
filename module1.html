@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 01: AI Fundamentals — evolv TPM AI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img class="logo-img-light" src="https://evolv.consulting/wp-content/uploads/2020/09/logo.png" alt="evolv" />
+      <img class="logo-img-dark"  src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+      <span class="logo-sub">TPM AI Program</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-modules">
+        <li><a href="module1.html" class="active" title="AI Fundamentals">01</a></li>
+        <li><a href="module2.html" title="Productivity & Workflow Automation">02</a></li>
+        <li><a href="module3.html" title="Client Case Studies">03</a></li>
+        <li><a href="module4.html" title="Hands-On Labs & Exercises">04</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="hero-label">Module 01</p>
+        <h1>AI <em>Fundamentals</em></h1>
+        <p class="hero-desc">Build a solid foundation in AI and machine learning concepts, master prompt engineering for TPM workflows, and navigate the modern AI tools landscape with confidence.</p>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- Section 1 -->
+      <div class="section">
+        <p class="section-label">Topic 01</p>
+        <h2>TPM &amp; AI 101</h2>
+        <p>AI is reshaping how programs are planned, tracked, and delivered. As a TPM, you don't need to build models — but you do need to understand how they work, what they can and can't do, and where they add the most value across your program lifecycle.</p>
+        <p>This section gives you a practical mental model for AI/ML, covering the key concepts you'll encounter as you integrate AI into your day-to-day work.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>AI &amp; ML Concepts</h3>
+            <p>Machine learning models learn patterns from data to make predictions or generate outputs. Large Language Models (LLMs) — like GPT-4 and Claude — are trained on vast text corpora and can reason, summarize, draft, and analyze in natural language. Understanding that these are probabilistic systems (not deterministic databases) helps you set the right expectations.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Prompting Basics</h3>
+            <p>A prompt is the instruction you give an AI model. The quality of the output depends heavily on how you structure your prompt. Key levers: context (who you are, what you need), format (bullet list, table, narrative), constraints (word count, tone), and examples (few-shot prompting). TPMs who prompt well unlock dramatically better outputs.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Model Types</h3>
+            <p>Different models serve different needs. <strong>Frontier LLMs</strong> (GPT-4o, Claude 3.5, Gemini Ultra) excel at reasoning and generation. <strong>Smaller/faster models</strong> handle classification and summarization at scale. <strong>Embedding models</strong> power semantic search. <strong>Multimodal models</strong> process images and documents alongside text — useful for design reviews and spec analysis.</p>
+          </div>
+          <div class="topic-card">
+            <h3>MCPs (Model Context Protocols)</h3>
+            <p>MCPs are standardized interfaces that allow AI models to connect to external tools, data sources, and systems. For TPMs, MCPs unlock integrations with Jira, Confluence, Slack, and dashboards — letting your AI assistant pull live project data and take actions, not just generate text.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Skills</h3>
+            <p>Skills are pre-built, reusable prompt templates and workflows packaged for specific tasks — such as generating a weekly status report from Jira data, or drafting a RAID log. Skills lower the barrier to AI adoption by giving teams consistent, tested starting points they can customize.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Agents</h3>
+            <p>AI agents are systems that can plan and take multi-step actions autonomously — reading data, making decisions, calling tools, and iterating toward a goal. For TPMs, agents can monitor program health, surface blockers, draft escalations, and even update trackers — reducing manual coordination overhead significantly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="section">
+        <p class="section-label">Topic 02</p>
+        <h2>Prompt Engineering for TPMs</h2>
+        <p>Effective prompting is a skill — and for TPMs, it's one of the highest-leverage skills to develop. The goal isn't to get any output; it's to get outputs that are directly usable in your programs. The prompts below are organized around the four scenarios where TPMs spend the most time.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>Planning</h3>
+            <p>Use AI to accelerate program planning by generating WBS drafts, dependency maps, and milestone breakdowns. The key is to provide rich context: team size, tech stack, timeline, constraints, and prior decisions. Ask for assumptions to be stated explicitly so you can review and correct them.</p>
+            <div class="lab-prompt">Example: "You are a TPM at a fintech company. Draft a 12-week rollout plan for a real-time payments feature including milestones, risks, and cross-functional dependencies. Assume a team of 8 engineers and 2 PMs. Surface your assumptions."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Risk Analysis</h3>
+            <p>AI can rapidly generate RAID logs, identify blind spots in your current risk register, and suggest mitigations. Give it your program context and ask it to play devil's advocate — it's particularly good at surfacing second-order risks that human teams overlook under time pressure.</p>
+            <div class="lab-prompt">Example: "Here is our current risk register for [program]. Identify gaps, flag any high-probability risks we may be underweighting, and suggest mitigations for the top 3 critical risks."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Status Reports</h3>
+            <p>Turn raw Jira data, meeting notes, or bullet updates into polished executive status reports. Provide the raw inputs and specify the audience (e.g., VP-level), format (RAG, narrative, table), and key dimensions to cover (scope, schedule, budget, risks, decisions needed).</p>
+            <div class="lab-prompt">Example: "Here are this week's Jira sprint results and meeting notes. Write a concise executive status report in RAG format. Audience: VP of Engineering. Highlight blockers requiring decisions."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Stakeholder Communications</h3>
+            <p>AI excels at adapting tone and level of detail for different audiences. Give it the core message, the audience profile, and the desired outcome. It can draft escalation emails, steering committee updates, all-hands talking points, and post-incident summaries — saving hours of writing and editing.</p>
+            <div class="lab-prompt">Example: "Draft a stakeholder email announcing a 2-week delay to our Q2 launch. Audience: external client. Tone: professional and solution-oriented. Include a brief explanation, impact summary, and next steps."</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="section">
+        <p class="section-label">Topic 03</p>
+        <h2>AI Tools Landscape</h2>
+        <p>The AI tools landscape is moving fast. Here's a practical orientation to the tools most relevant for TPMs at evolv — what each does best, and where to reach for it.</p>
+
+        <div class="tool-grid">
+          <div class="tool-card">
+            <h3>ChatGPT</h3>
+            <p>OpenAI's flagship assistant. Strong general-purpose reasoning, drafting, and summarization. GPT-4o supports file uploads and image analysis — useful for reviewing decks, specs, and diagrams. Best for: ad-hoc drafting, brainstorming, and document analysis.</p>
+          </div>
+          <div class="tool-card">
+            <h3>Claude Code / Cowork</h3>
+            <p>Anthropic's Claude models, optimized for long-context reasoning and nuanced instruction-following. Claude Code extends Claude into terminal and IDE environments. Best for: complex multi-step prompts, code review, and agentic task automation.</p>
+          </div>
+          <div class="tool-card">
+            <h3>Gemini</h3>
+            <p>Google's multimodal AI, deeply integrated with Workspace (Docs, Sheets, Slides, Gmail). Ideal for TPMs already working in Google's ecosystem. Best for: summarizing long documents, drafting in Docs, and data analysis in Sheets.</p>
+          </div>
+          <div class="tool-card">
+            <h3>Perplexity</h3>
+            <p>An AI-powered search engine that cites its sources — making it ideal for research tasks where accuracy and verifiability matter. Best for: competitive research, technology due diligence, policy lookups, and any task requiring traceable facts.</p>
+          </div>
+        </div>
+
+        <div class="tag-list">
+          <span class="tag">ChatGPT</span>
+          <span class="tag">Claude Code</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">Perplexity</span>
+          <span class="tag">GPT-4o</span>
+          <span class="tag">Claude 3.5</span>
+          <span class="tag">Gemini Ultra</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="bottom-nav">
+    <a class="btn-nav disabled" href="#">&larr; Previous</a>
+    <a class="btn-nav-home" href="index.html">&uarr; All Modules</a>
+    <a class="btn-nav" href="module2.html">Next &rarr;</a>
+  </div>
+
+  <footer>
+    <img class="footer-logo-img" src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+    <p>&copy; 2026 evolv Consulting. Internal use only.</p>
+    <p>Module 01 of 04</p>
+  </footer>
+
+</body>
+</html>

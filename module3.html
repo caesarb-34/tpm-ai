@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 03: Client Case Studies — evolv TPM AI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img class="logo-img-light" src="https://evolv.consulting/wp-content/uploads/2020/09/logo.png" alt="evolv" />
+      <img class="logo-img-dark"  src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+      <span class="logo-sub">TPM AI Program</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-modules">
+        <li><a href="module1.html" title="AI Fundamentals">01</a></li>
+        <li><a href="module2.html" title="Productivity & Workflow Automation">02</a></li>
+        <li><a href="module3.html" class="active" title="Client Case Studies">03</a></li>
+        <li><a href="module4.html" title="Hands-On Labs & Exercises">04</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="hero-label">Module 03</p>
+        <h1>Client<br /><em>Case Studies</em></h1>
+        <p class="hero-desc">How evolv TPMs applied AI to accelerate delivery, improve stakeholder alignment, and reduce coordination overhead across real enterprise engagements.</p>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <div class="section">
+        <p class="section-label">Case Studies</p>
+        <h2>Select a Client</h2>
+
+        <div class="client-buttons">
+          <a class="btn-client" href="#">Client &mdash; SoFi</a>
+          <a class="btn-client" href="#">Client &mdash; Toyota</a>
+          <a class="btn-client" href="#">Client &mdash; PayPal</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="bottom-nav">
+    <a class="btn-nav" href="module2.html">&larr; Previous</a>
+    <a class="btn-nav-home" href="index.html">&uarr; All Modules</a>
+    <a class="btn-nav" href="module4.html">Next &rarr;</a>
+  </div>
+
+  <footer>
+    <img class="footer-logo-img" src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+    <p>&copy; 2026 evolv Consulting. Internal use only.</p>
+    <p>Module 03 of 04</p>
+  </footer>
+
+</body>
+</html>

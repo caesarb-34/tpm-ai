@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 02: Productivity & Workflow Automation — evolv TPM AI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function() {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">
+      <img class="logo-img-light" src="https://evolv.consulting/wp-content/uploads/2020/09/logo.png" alt="evolv" />
+      <img class="logo-img-dark"  src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+      <span class="logo-sub">TPM AI Program</span>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-modules">
+        <li><a href="module1.html" title="AI Fundamentals">01</a></li>
+        <li><a href="module2.html" class="active" title="Productivity & Workflow Automation">02</a></li>
+        <li><a href="module3.html" title="Client Case Studies">03</a></li>
+        <li><a href="module4.html" title="Hands-On Labs & Exercises">04</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="hero-label">Module 02</p>
+        <h1>Productivity &amp;<br /><em>Workflow Automation</em></h1>
+        <p class="hero-desc">Reclaim hours each week by automating the recurring, high-effort reporting work that consumes TPM bandwidth — and replace it with AI-generated views your stakeholders actually want to read.</p>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- Section 1 -->
+      <div class="section">
+        <p class="section-label">Topic 01</p>
+        <h2>Automating Status Reports, Meeting Summaries &amp; Action Items</h2>
+        <p>A significant portion of a TPM's week is spent producing artifacts that synthesize information — status reports, meeting notes, action item trackers, and escalation summaries. These tasks are high-effort and often low-differentiation. AI can handle the heavy lifting, leaving you to focus on the decisions that actually require your judgment.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>Automated Status Reports</h3>
+            <p>Connect your AI assistant to Jira via MCP or export sprint data as CSV/JSON, then use a standing prompt template to generate a formatted weekly status report. The template should specify: audience, RAG status criteria, sections required (scope, schedule, risks, decisions), and tone. Run it every Friday in under 60 seconds.</p>
+            <div class="lab-prompt">Workflow: Export Jira sprint → feed to AI with status report prompt → review and send. With MCP integration, the export step is eliminated entirely.</div>
+          </div>
+          <div class="topic-card">
+            <h3>Meeting Summaries</h3>
+            <p>Use an AI transcription tool (Otter.ai, Fireflies, or Gemini in Google Meet) to capture meeting audio. Feed the transcript to your AI assistant with a summarization prompt that extracts: key decisions, open questions, risks raised, and action items with owners and due dates. Output is a clean summary ready to paste into Confluence or email.</p>
+            <div class="lab-prompt">Prompt pattern: "Summarize this meeting transcript. Extract: (1) decisions made, (2) action items with owner and due date, (3) open questions, (4) risks or blockers raised. Format as a structured list."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Action Item Tracking</h3>
+            <p>After generating meeting summaries, use AI to parse action items into structured data — owner, task, due date, priority — that can be imported directly into Jira or tracked in a shared sheet. AI can also draft follow-up messages to action item owners, reducing the manual follow-through burden on TPMs.</p>
+            <div class="lab-prompt">Prompt pattern: "From this action item list, generate a table with columns: Owner, Task Description, Due Date, Priority (High/Medium/Low), Status (Open). Fill Status as Open for all new items."</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="section">
+        <p class="section-label">Topic 02</p>
+        <h2>Leveraging Jira Data for Actionable Dashboards</h2>
+        <p>Jira holds a wealth of signal about your program health — but raw ticket data is hard for stakeholders to act on. AI bridges the gap between Jira's data layer and the narrative your stakeholders need, transforming query outputs into dashboards, summaries, and risk flags.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>From Jira Exports to AI-Ready Data</h3>
+            <p>Start by exporting your Jira board or backlog to CSV. Common fields to include: issue key, summary, status, priority, assignee, sprint, story points, due date, and labels. This export becomes your AI's raw input — feed it alongside your prompt to generate structured views. For real-time workflows, use Jira's REST API or Claude's MCP connector to skip the export step.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Health Dashboards</h3>
+            <p>Ask AI to analyze sprint velocity trends, identify tickets at risk of missing their sprint, flag items that have been in-progress more than 3 days without updates, and surface epics behind schedule. The output can be formatted as an executive-ready summary or a color-coded risk table — your choice.</p>
+            <div class="lab-prompt">Prompt: "Analyze this Jira sprint export. Identify: (1) tickets at risk of not completing this sprint, (2) blockers by team, (3) epics with more than 20% of tickets overdue. Output as a priority-ordered risk table."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Dependency &amp; Blocker Views</h3>
+            <p>Cross-team dependencies are a primary source of program delay — and they're often buried in Jira comments or link fields. Use AI to extract all blocking relationships from your export, group them by team, and surface the critical path items where a delay would cascade. This gives you a dependency dashboard in minutes, not hours.</p>
+            <div class="lab-prompt">Prompt: "From this Jira export, extract all 'blocked by' and 'blocking' relationships. Group by team. Identify any items on the critical path that are currently blocked. Output as a dependency risk table."</div>
+          </div>
+          <div class="topic-card">
+            <h3>Stakeholder-Ready Views</h3>
+            <p>Different stakeholders need different views of the same data. AI can reformat the same Jira export into an engineer-facing sprint burndown summary, a PM-facing milestone tracker, and an exec-facing one-pager — all from a single source of truth. Define your audience in the prompt and let AI handle the translation.</p>
+            <div class="lab-prompt">Prompt: "Using this Jira data, generate three views: (1) engineer-facing sprint task list with status, (2) PM-facing milestone summary with RAG status, (3) exec-facing one-paragraph program health update. Tailor the language and detail level for each audience."</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="section">
+        <p class="section-label">Workflow Summary</p>
+        <h2>The Automated TPM Reporting Stack</h2>
+        <p>Combining the techniques in this module gives you a lean, AI-powered reporting stack that runs in the background of your program work — generating the artifacts stakeholders need without consuming your prime focus hours.</p>
+
+        <div class="topic-cards">
+          <div class="topic-card">
+            <h3>Weekly Rhythm</h3>
+            <p><strong>Monday:</strong> AI generates sprint kickoff summary from backlog.<br /><strong>Wednesday:</strong> Mid-sprint health check from Jira export — flags at-risk tickets.<br /><strong>Friday:</strong> AI generates full status report + meeting summaries from the week's transcripts.<br /><strong>On demand:</strong> Stakeholder-specific views generated in &lt;2 minutes.</p>
+          </div>
+          <div class="topic-card">
+            <h3>Tools in the Stack</h3>
+            <p>Jira (data source) &rarr; Claude Code or ChatGPT (generation) &rarr; Confluence or Slack (distribution). Optional: Otter.ai or Fireflies for transcription, Google Sheets for action item tracking, MCP connectors for real-time Jira access without manual exports.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="bottom-nav">
+    <a class="btn-nav" href="module1.html">&larr; Previous</a>
+    <a class="btn-nav-home" href="index.html">&uarr; All Modules</a>
+    <a class="btn-nav" href="module3.html">Next &rarr;</a>
+  </div>
+
+  <footer>
+    <img class="footer-logo-img" src="https://evolv.consulting/wp-content/uploads/2020/09/logo_footer.png" alt="evolv" />
+    <p>&copy; 2026 evolv Consulting. Internal use only.</p>
+    <p>Module 02 of 04</p>
+  </footer>
+
+</body>
+</html>
