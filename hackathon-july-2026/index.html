@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon July 2026 — Timeline & Milestones</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Nunito Sans', sans-serif;
+      background: #f5f5f5;
+      color: #343434;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: #2E3952;
+      padding: 32px 48px 28px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      background: #D15635;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-mark span {
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: -1px;
+    }
+
+    .header-text h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .header-text p {
+      font-family: 'Nunito Sans', sans-serif;
+      font-size: 13px;
+      color: #D9D9D9;
+      margin-top: 2px;
+    }
+
+    /* Hero band */
+    .hero {
+      background: #D15635;
+      padding: 48px 48px 40px;
+    }
+
+    .hero h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: clamp(28px, 4vw, 44px);
+      color: #fff;
+      line-height: 1.15;
+      max-width: 700px;
+    }
+
+    .hero p {
+      margin-top: 14px;
+      font-size: 16px;
+      color: rgba(255,255,255,0.88);
+      max-width: 680px;
+      line-height: 1.6;
+    }
+
+    /* Main content */
+    main {
+      max-width: 860px;
+      margin: 48px auto;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #D15635;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      color: #2E3952;
+      margin-bottom: 8px;
+    }
+
+    .section-intro {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.65;
+      margin-bottom: 32px;
+      max-width: 680px;
+    }
+
+    /* Timeline table */
+    .timeline-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(46,57,82,0.08);
+    }
+
+    .timeline-table thead tr {
+      background: #2E3952;
+    }
+
+    .timeline-table thead th {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 14px 24px;
+      text-align: left;
+    }
+
+    .timeline-table tbody tr {
+      border-bottom: 1px solid #ebebeb;
+      transition: background 0.15s;
+    }
+
+    .timeline-table tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    .timeline-table tbody tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .timeline-table tbody tr:hover {
+      background: #fff5f2;
+    }
+
+    .timeline-table td {
+      padding: 16px 24px;
+      font-size: 15px;
+      vertical-align: middle;
+      color: #343434;
+      line-height: 1.5;
+    }
+
+    .timeline-table td:first-child {
+      font-weight: 600;
+      color: #2E3952;
+    }
+
+    .timeline-table td:last-child {
+      color: #555;
+      white-space: nowrap;
+    }
+
+    /* Status badge */
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .badge-done {
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+
+    .badge-upcoming {
+      background: #fff3e0;
+      color: #e65100;
+    }
+
+    .badge-tbd {
+      background: #f0f0f0;
+      color: #757575;
+    }
+
+    /* Footer note */
+    .footer-note {
+      margin-top: 28px;
+      padding: 16px 20px;
+      background: #fff;
+      border-left: 4px solid #D15635;
+      border-radius: 0 6px 6px 0;
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+      box-shadow: 0 1px 6px rgba(46,57,82,0.06);
+    }
+
+    /* Page footer */
+    footer {
+      background: #2E3952;
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      margin-top: 64px;
+      font-family: 'Nunito Sans', sans-serif;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 20px 20px 18px; }
+      .hero { padding: 32px 20px 28px; }
+      main { margin: 28px auto; }
+      .timeline-table td, .timeline-table thead th { padding: 12px 14px; }
+      .timeline-table td:last-child { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-mark"><span>e</span></div>
+    <div class="header-text">
+      <h1>evolv Consulting</h1>
+      <p>Internal Program Update</p>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h2>Hackathon July 2026</h2>
+    <p>Project Phoenix — Timeline & Milestones. Key dates and delivery checkpoints for the upcoming hackathon.</p>
+  </div>
+
+  <main>
+    <p class="section-label">Program Schedule</p>
+    <h2 class="section-title">Timeline and Milestones</h2>
+    <p class="section-intro">
+      The project has several key milestones that have been achieved and are planned for the upcoming months.
+      These milestones are critical to ensuring the project's success and timely delivery.
+    </p>
+
+    <table class="timeline-table">
+      <thead>
+        <tr>
+          <th>Milestone</th>
+          <th>Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Send out Hackathon email announcement &amp; Categories</td>
+          <td>Week of June 15th</td>
+          <td><span class="badge badge-upcoming">Upcoming</span></td>
+        </tr>
+        <tr>
+          <td>Category Selection, Idea Submission &amp; Team Formation</td>
+          <td>Week of July 6 (July 6–10)</td>
+          <td><span class="badge badge-upcoming">Upcoming</span></td>
+        </tr>
+        <tr>
+          <td>Team Kickoff &amp; Preparation</td>
+          <td>Week of July 13 (July 13–17)</td>
+          <td><span class="badge badge-upcoming">Upcoming</span></td>
+        </tr>
+        <tr>
+          <td>Hackathon Day 1</td>
+          <td>Thursday, July 23</td>
+          <td><span class="badge badge-upcoming">Upcoming</span></td>
+        </tr>
+        <tr>
+          <td>Hackathon Day 2</td>
+          <td>Friday, July 24</td>
+          <td><span class="badge badge-upcoming">Upcoming</span></td>
+        </tr>
+        <tr>
+          <td>Presentation &amp; Judging Day</td>
+          <td>TBD</td>
+          <td><span class="badge badge-tbd">TBD</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer-note">
+      The team is focused on meeting these deadlines and maintaining high standards of quality throughout the process. Reach out to the Project Phoenix team for questions or updates.
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 evolv Consulting &nbsp;·&nbsp; Hackathon July 2026 &nbsp;·&nbsp; Project Phoenix
+  </footer>
+
+</body>
+</html>
